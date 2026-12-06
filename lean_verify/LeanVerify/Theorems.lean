@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms elephas_memory_hierarchy_reentrancy_blocked
+#print axioms elephas_memory_hierarchy_underpaid_rejected
+#print axioms elephas_memory_hierarchy_zero_owner_rejected
+#print axioms elephas_memory_hierarchy_mint_preserves_cap
+#print axioms elephas_memory_hierarchy_mint_conserves_supply_diff
+end LeanVerify
